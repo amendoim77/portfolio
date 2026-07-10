@@ -79,25 +79,25 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const projects = [
         {
-            title: 'Site acessível',
+            title: 'Cards toggle',
             description: 'catarstas do iguaçu .',
             technologies: ['HTML', 'CSS', 'JavaScript'],
             liveLink: 'https://amendoim77.github.io/CARDSTogg/',
             codeLink: 'https://github.com/amendoim77/CARDSTogg'
         },
                  {
-            title: 'Site acessível',
-            description: 'Um site sobre o Tropicália, desenvolvido pela Alura, para o curso de Acessibilidade na Web.',
+            title: 'flexbox',
+            description: 'um site sobre cartoes.',
             technologies: ['HTML', 'CSS', 'JavaScript'],
-            liveLink: '#',
-            codeLink: '#'
+            liveLink: 'https://amendoim77.github.io/flexbox/',
+            codeLink: 'https://github.com/amendoim77/flexbox'
         },
           {
-            title: 'Site acessível',
-            description: 'Um site sobre o Tropicália, desenvolvido pela Alura, para o curso de Acessibilidade na Web.',
+            title: 'atividade',
+            description: 'um site sobre o jogo ghost of yotei.',
             technologies: ['HTML', 'CSS', 'JavaScript'],
-            liveLink: '#',
-            codeLink: '#'
+            liveLink: 'https://github.com/amendoim77/atividade',
+            codeLink: 'https://amendoim77.github.io/atividade/'
         },
 
         {
