@@ -80,11 +80,26 @@ document.addEventListener('DOMContentLoaded', function() {
     const projects = [
         {
             title: 'Site acessível',
+            description: 'catarstas do iguaçu .',
+            technologies: ['HTML', 'CSS', 'JavaScript'],
+            liveLink: 'https://amendoim77.github.io/CARDSTogg/',
+            codeLink: 'https://github.com/amendoim77/CARDSTogg'
+        },
+                 {
+            title: 'Site acessível',
             description: 'Um site sobre o Tropicália, desenvolvido pela Alura, para o curso de Acessibilidade na Web.',
             technologies: ['HTML', 'CSS', 'JavaScript'],
             liveLink: '#',
             codeLink: '#'
         },
+          {
+            title: 'Site acessível',
+            description: 'Um site sobre o Tropicália, desenvolvido pela Alura, para o curso de Acessibilidade na Web.',
+            technologies: ['HTML', 'CSS', 'JavaScript'],
+            liveLink: '#',
+            codeLink: '#'
+        },
+
         {
             title: 'Site do portfólio',
             description: 'Esse site de portfólio, tendo o template sido desenvolvido por Sam Bispo, para as aulas de Back-end.',
